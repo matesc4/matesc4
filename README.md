@@ -8,9 +8,9 @@ I focus on reliable infrastructure, reproducible troubleshooting and evidence-dr
 
 | Start here | What you can inspect |
 | --- | --- |
-| [Kubernetes readiness & rollback lab](https://github.com/matesc4/github-showcase/tree/main/11-incident-triage/kind-lab) | A disposable kind cluster, controlled readiness regression, workload rollback and observable recovery. [Verified CI run](https://github.com/matesc4/github-showcase/actions/runs/51333254262) |
-| [Incident triage](https://github.com/matesc4/github-showcase/tree/main/11-incident-triage) | A fictional cluster incident: correlate observations, distinguish current from stale evidence and narrow the fault. |
-| [GGUF metadata comparator](https://github.com/matesc4/github-showcase/tree/main/12-gguf-comparator) · [Evidence & recovery](https://github.com/matesc4/github-showcase/tree/main/13-evidence-recovery) | Bounded local metadata checks and reliable task recovery without assuming an unverified success. |
+| [Kubernetes readiness & rollback lab](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.en.md) | A disposable kind cluster, controlled readiness regression, workload rollback and observable recovery. [Verified CI run](https://github.com/matesc4/github-showcase/actions/runs/51333254262) |
+| [Incident triage](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/README.en.md) | A fictional cluster incident: correlate observations, distinguish current from stale evidence and narrow the fault. |
+| [GGUF metadata comparator](https://github.com/matesc4/github-showcase/blob/main/12-gguf-comparator/README.en.md) · [Evidence & recovery](https://github.com/matesc4/github-showcase/blob/main/13-evidence-recovery/README.en.md) | Bounded local metadata checks and reliable task recovery without assuming an unverified success. |
 
 [Explore the full portfolio (16 examples · EN/DE)](https://github.com/matesc4/github-showcase) · [Portfolio CI](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml) · [LinkedIn](https://www.linkedin.com/in/matejsc/)
 
