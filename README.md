@@ -2,17 +2,22 @@
 
 **Vienna, Austria · Linux · Kubernetes / OpenShift · Reliability & automation**
 
-I focus on reliable infrastructure, reproducible troubleshooting and evidence-driven automation. My [21 work samples](https://github.com/matesc4/github-showcase) include 16 offline demos and five standalone projects with tests and reproducible examples.
+I troubleshoot Linux and Kubernetes services and explain when to hold a release or roll back a change. My [21 work samples](https://github.com/matesc4/github-showcase) include 16 offline demos and five standalone projects with tests and reproducible examples.
 
 ### Start here
 
 | Work sample | What you can inspect |
 | --- | --- |
 | [Linux service reliability lab](https://github.com/matesc4/linux-service-reliability-lab) | Check whether a restarted systemd service answers a fresh request correctly. Compare recovery, stale replies and start limits. |
-| [Kubernetes readiness & rollback lab](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.en.md) | A disposable kind cluster, controlled readiness regression, workload rollback and observable recovery. [Verified CI run](https://github.com/matesc4/github-showcase/actions/runs/51482124083) |
+| [Kubernetes readiness & rollback lab](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.en.md) | A disposable kind cluster, controlled readiness regression, workload rollback and observable recovery. [Verified CI run](https://github.com/matesc4/github-showcase/actions/runs/51543762692) |
 | [VM maintenance preflight](https://github.com/matesc4/infrastructure-maintenance-preflight) | Decide whether a change fits the maintenance window, including rollback. Seven offline checks distinguish blockers from missing evidence. |
 
 The Linux lab supports fixture replay and optional live systemd runs in a test environment. Kubernetes CI uses a temporary cluster. The maintenance, GPU and benchmark examples use synthetic data.
+
+**Two support cases · December 2026**
+
+- **[Service active, wrong reply](https://github.com/matesc4/linux-service-reliability-lab/blob/main/SUPPORT-CASE.md)** · Why I keep the incident open, what I tell the customer and what the application team needs to investigate. [Linux tests](https://github.com/matesc4/linux-service-reliability-lab/actions/runs/51546706974)
+- **[35 minutes left for maintenance](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/SUPPORT-CASE.md)** · Why I postpone the update and how a missing restore record affects the decision. [Preflight tests](https://github.com/matesc4/infrastructure-maintenance-preflight/actions/runs/51546730377)
 
 ### More work samples
 
@@ -28,15 +33,20 @@ The Linux lab supports fixture replay and optional live systemd runs in a test e
 
 ### Deutsch
 
-Mein Schwerpunkt liegt auf zuverlässiger Infrastruktur, Linux, Kubernetes/OpenShift und nachvollziehbarer Automatisierung. Die [deutschsprachige Portfolio-Übersicht](https://github.com/matesc4/github-showcase/blob/main/README.de.md) führt zu allen 21 Arbeitsproben mit 16 Offline-Demos und fünf eigenständigen Projekten.
+Ich grenze Störungen auf Linux- und Kubernetes-Plattformen ein und erkläre, wann ich eine Freigabe zurückhalte oder eine Änderung zurückrolle. Die [deutschsprachige Portfolio-Übersicht](https://github.com/matesc4/github-showcase/blob/main/README.de.md) führt zu allen 21 Arbeitsproben mit 16 Offline-Demos und fünf eigenständigen Projekten.
 
 **Einstieg**
 
 - [Linux mit systemd](https://github.com/matesc4/linux-service-reliability-lab/blob/main/README.de.md) – Antwortet der Dienst nach dem Neustart wieder korrekt?
-- [Kubernetes mit Readiness und Rollback](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.md) – Welche Endpunkte bleiben beim fehlerhaften Rollout bereit? [CI-Lauf](https://github.com/matesc4/github-showcase/actions/runs/51482124083)
+- [Kubernetes mit Readiness und Rollback](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.md) – Welche Endpunkte bleiben beim fehlerhaften Rollout bereit? [CI-Lauf](https://github.com/matesc4/github-showcase/actions/runs/51543762692)
 - [VM-Wartungscheck](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/README.de.md) – Reichen Zeit und Ressourcen auch für einen Rollback?
 
 Das Linux-Lab bietet feste Testfälle und einen optionalen Lauf mit systemd in einer Testumgebung. Das Kubernetes-Lab läuft in einem temporären Cluster. Wartungsplanung, GPU-Warteschlange und Benchmark-Auswertung nutzen synthetische Daten.
+
+**Zwei Supportfälle · Dezember 2026**
+
+- **[Dienst aktiv, Antwort falsch](https://github.com/matesc4/linux-service-reliability-lab/blob/main/SUPPORT-CASE.de.md)** · Warum der Vorfall offen bleibt, was ich dem Kunden mitteile und welche Belege das Anwendungsteam braucht. [Linux-Tests](https://github.com/matesc4/linux-service-reliability-lab/actions/runs/51546706974)
+- **[35 Minuten bis zum Ende der Wartung](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/SUPPORT-CASE.de.md)** · Warum ich das Update verschiebe und wie ein fehlender Restore-Nachweis die Entscheidung verändert. [Wartungstests](https://github.com/matesc4/infrastructure-maintenance-preflight/actions/runs/51546730377)
 
 **Weitere Projekte**
 
