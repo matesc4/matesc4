@@ -2,7 +2,7 @@
 
 **Vienna, Austria · Linux · Kubernetes / OpenShift · Reliability & automation**
 
-I focus on reliable infrastructure, reproducible troubleshooting and evidence-driven automation. My public portfolio contains small, independently runnable engineering examples with explicit assumptions, tests and scope limits.
+I focus on reliable infrastructure, reproducible troubleshooting and evidence-driven automation. My [21 work samples](https://github.com/matesc4/github-showcase) include 16 offline demos and five standalone projects with tests and reproducible examples.
 
 ### Selected work
 
@@ -17,13 +17,13 @@ I focus on reliable infrastructure, reproducible troubleshooting and evidence-dr
 | [Incident triage](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/README.en.md) | A fictional cluster incident: correlate observations, distinguish current from stale evidence and narrow the fault. |
 | [GGUF metadata comparator](https://github.com/matesc4/github-showcase/blob/main/12-gguf-comparator/README.en.md) · [Evidence & recovery](https://github.com/matesc4/github-showcase/blob/main/13-evidence-recovery/README.en.md) | Bounded local metadata checks and reliable task recovery without assuming an unverified success. |
 
-[Explore the showcase (16 examples · EN/DE)](https://github.com/matesc4/github-showcase) · [Portfolio CI](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml) · [LinkedIn](https://www.linkedin.com/in/matejsc/)
+[Portfolio CI](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml) · [LinkedIn](https://www.linkedin.com/in/matejsc/)
 
 ### Deutsch
 
-Mein Schwerpunkt liegt auf zuverlässiger Infrastruktur, Linux, Kubernetes/OpenShift und nachvollziehbarer Automatisierung. Die [deutschsprachige Portfolio-Übersicht](https://github.com/matesc4/github-showcase/blob/main/README.de.md) enthält 16 Beispiele mit Tests, Reproduktionsanleitungen und klarer Abgrenzung.
+Mein Schwerpunkt liegt auf zuverlässiger Infrastruktur, Linux, Kubernetes/OpenShift und nachvollziehbarer Automatisierung. Die [deutschsprachige Portfolio-Übersicht](https://github.com/matesc4/github-showcase/blob/main/README.de.md) führt zu allen 21 Arbeitsproben mit 16 Offline-Demos und fünf eigenständigen Projekten.
 
-**Fünf weitere Projekte mit Tests und interaktiven Beispielen**
+**Fünf eigenständige Projekte mit Tests und interaktiven Beispielen**
 
 - [Linux mit systemd](https://github.com/matesc4/linux-service-reliability-lab/blob/main/README.de.md) – Antwortet der Dienst nach dem Neustart wieder korrekt?
 - [VM-Wartungscheck](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/README.de.md) – Reichen Zeit und Ressourcen auch für einen Rollback?
