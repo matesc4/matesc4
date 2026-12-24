@@ -6,7 +6,7 @@ Vienna, Austria · Linux · Kubernetes / OpenShift · Automation
 
 I investigate service failures and help teams decide whether to proceed, pause or roll back a change. These labs show what I check, how I test recovery and what I tell the customer.
 
-[![Platform labs](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml) [![Linux tests](https://github.com/matesc4/linux-service-reliability-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/linux-service-reliability-lab/actions/workflows/ci.yml) [![VM tests](https://github.com/matesc4/infrastructure-maintenance-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/infrastructure-maintenance-preflight/actions/workflows/ci.yml)
+[![Platform labs](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml) &nbsp; **Linux** [![Linux tests](https://github.com/matesc4/linux-service-reliability-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/linux-service-reliability-lab/actions/workflows/ci.yml) &nbsp; **VM** [![VM tests](https://github.com/matesc4/infrastructure-maintenance-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/infrastructure-maintenance-preflight/actions/workflows/ci.yml)
 
 ### Start here
 
