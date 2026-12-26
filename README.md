@@ -16,6 +16,8 @@ I investigate service failures and help teams decide whether to proceed, pause o
 | [Kubernetes and Kustomize](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.en.md) | Which endpoints stay ready when a rollout stalls? | [Inspect the rollback test](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) |
 | [VM maintenance preflight](https://github.com/matesc4/infrastructure-maintenance-preflight) | Is there enough time to complete the update and still recover? | [Change decision and handover](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/SUPPORT-CASE.md) |
 
+[![GitOps · G1 → G2 → Drift → Self-heal → G3. Windows 01 · 6 primary / 1 error / 25 standby. Messwerte und Verlauf öffnen · Explore the recorded run](assets/recovery-labs.png)](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html)
+
 [GitOps with Argo CD](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=en#gitops) · Follow a ConfigMap through drift and automatic repair on K3s. [Process failover](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=en#failover) · Inspect all 320 requests across ten runs on one host.
 
 The Linux lab supports fixture replay and an optional systemd run in a test environment. Kubernetes CI uses a temporary kind cluster. The VM, GPU and benchmark examples use synthetic data.
