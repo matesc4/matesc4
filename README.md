@@ -8,7 +8,7 @@ Vienna, Austria · [Deutsch](#deutsch) · [Portfolio](https://matesc4.github.io/
 
 **[Kubernetes rollback](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.en.md)**<br>
 In my `kind` test cluster, the new pod was running but failed its readiness check. I rolled the deployment back to the previous revision. Before the fault, during the stalled rollout and after the rollback, Kubernetes reported two ready endpoints. All three HTTP checks passed.<br>
-[Lab](https://matesc4.github.io/github-showcase/11-incident-triage/kind-lab/index.html?lang=en) · [Results (JSON)](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run-27.json) · [Code](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) · [Tests](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/test.mjs)
+[Triage simulation](https://matesc4.github.io/github-showcase/11-incident-triage/index.html?lang=en) · [Results (JSON)](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run-27.json) · [Code](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) · [Tests](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/test.mjs)
 
 **[Linux / systemd](https://github.com/matesc4/linux-service-reliability-lab/blob/main/SUPPORT-CASE.md)**<br>
 The restarted service was active but returned a stale value. I would keep the incident open.<br>
@@ -36,7 +36,7 @@ Mit einem Kollegen betreute ich OpenShift- und OKD-Cluster für Entwicklung und 
 
 **[Kubernetes-Rollback](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.md)**<br>
 In meinem `kind`-Testcluster lief der neue Pod, bestand aber die Readiness-Prüfung nicht. Ich setzte das Deployment auf die vorherige Revision zurück. Vor dem Fehler, beim blockierten Rollout und nach dem Rollback meldete Kubernetes je zwei bereite Endpunkte. Alle drei HTTP-Tests waren erfolgreich.<br>
-[Versuch](https://matesc4.github.io/github-showcase/11-incident-triage/kind-lab/index.html?lang=de) · [Messdaten (JSON)](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run-27.json) · [Code](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) · [Tests](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/test.mjs)
+[Triage-Simulation](https://matesc4.github.io/github-showcase/11-incident-triage/index.html?lang=de) · [Messdaten (JSON)](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run-27.json) · [Code](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) · [Tests](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/test.mjs)
 
 **[Linux / systemd](https://github.com/matesc4/linux-service-reliability-lab/blob/main/SUPPORT-CASE.de.md)**<br>
 Der Dienst war nach dem Neustart aktiv, lieferte aber einen alten Wert. Ich würde den Vorfall offen lassen.<br>
