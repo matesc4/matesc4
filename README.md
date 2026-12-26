@@ -1,43 +1,55 @@
-# Matej Š. · Linux & Platform Engineering
+# Matej Š. · Linux & Platform Engineer
 
-**[Interactive portfolio](https://matesc4.github.io/github-showcase/?lang=en) · [Interaktive Galerie](https://matesc4.github.io/github-showcase/?lang=de) · [Deutsch](#deutsch) · [LinkedIn](https://www.linkedin.com/in/matejsc/)**
+A colleague and I managed OpenShift and OKD clusters for development and production as part of a platform team. In my own labs, I check how soon a service returns correct answers after a failure.
 
-Vienna, Austria · Linux · Kubernetes / OpenShift · Automation
+Vienna, Austria · [Deutsch](#deutsch) · [Portfolio](https://matesc4.github.io/github-showcase/?lang=en) · [Arbeitsproben](https://matesc4.github.io/github-showcase/?lang=de) · [LinkedIn](https://www.linkedin.com/in/matejsc/)
 
-I investigate service failures and help teams decide whether to proceed, pause or roll back a change. These labs show what I check, how I test recovery and what I tell the customer.
+### Three cases from my labs
 
-[![Platform labs](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/github-showcase/actions/workflows/ci.yml) &nbsp; **Linux** [![Linux tests](https://github.com/matesc4/linux-service-reliability-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/linux-service-reliability-lab/actions/workflows/ci.yml) &nbsp; **VM** [![VM tests](https://github.com/matesc4/infrastructure-maintenance-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matesc4/infrastructure-maintenance-preflight/actions/workflows/ci.yml)
+**[Linux / systemd](https://github.com/matesc4/linux-service-reliability-lab/blob/main/SUPPORT-CASE.md)**<br>
+The restarted service was active but returned a stale value. I would keep the incident open.<br>
+[Demo](https://matesc4.github.io/github-showcase/projects/linux-service-reliability-lab/index.html?lang=en) · [Code](https://github.com/matesc4/linux-service-reliability-lab/blob/main/lab.py) · [Tests](https://github.com/matesc4/linux-service-reliability-lab/blob/main/test_lab.py)
 
-### Start here
+**[Kubernetes rollback](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.en.md)**<br>
+In a `kind` cluster, both original endpoints were still ready when the rollout stalled. The rollback restored the original probe path.<br>
+[Triage demo](https://matesc4.github.io/github-showcase/11-incident-triage/index.html?lang=en) · [Code](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) · [Tests](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/test.mjs)
 
-| Project | Question | Take a closer look |
-| --- | --- | --- |
-| [Linux and systemd](https://github.com/matesc4/linux-service-reliability-lab) | The service restarted. Does it answer a fresh request correctly? | [Customer update and escalation](https://github.com/matesc4/linux-service-reliability-lab/blob/main/SUPPORT-CASE.md) |
-| [Kubernetes and Kustomize](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.en.md) | Which endpoints stay ready when a rollout stalls? | [Inspect the rollback test](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) |
-| [VM maintenance preflight](https://github.com/matesc4/infrastructure-maintenance-preflight) | Is there enough time to complete the update and still recover? | [Change decision and handover](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/SUPPORT-CASE.md) |
+**[VM maintenance](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/SUPPORT-CASE.md)**<br>
+In this simulation, 35 minutes remain. The update and a possible rollback require 45 minutes in total. I would postpone maintenance.<br>
+[Demo](https://matesc4.github.io/github-showcase/projects/infrastructure-maintenance-preflight/index.html?lang=en) · [Code](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/preflight.py) · [Tests](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/test_preflight.py)
 
-[![GitOps · G1 → G2 → Drift → Self-heal → G3. Windows 01 · 6 primary / 1 error / 25 standby. Messwerte und Verlauf öffnen · Explore the recorded run](assets/recovery-labs.png)](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html)
+### GitOps and failover
 
-[GitOps with Argo CD](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=en#gitops) · Follow a ConfigMap through drift and automatic repair on K3s. [Process failover](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=en#failover) · Inspect all 320 requests across ten runs on one host.
+[![Argo CD on K3s, ConfigMap values blue → green → violet → green → blue. Windows 01, 6 primary replies, 1 error, 25 standby replies.](assets/recovery-labs.png)](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html)
 
-The Linux lab supports fixture replay and an optional systemd run in a test environment. Kubernetes CI uses a temporary kind cluster. The VM, GPU and benchmark examples use synthetic data.
+[Argo CD](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=en#gitops) corrected a manual edit to the ConfigMap without a new commit. The next commit restored the original desired value.
 
-[GPU scheduling](https://github.com/matesc4/gpu-capacity-admission-control) · [Benchmark quality](https://github.com/matesc4/benchmark-quality-telemetry) · [Read-only MCP server](https://github.com/matesc4/read-only-mcp-server) · [All 21 samples and source code](https://github.com/matesc4/github-showcase)
+In my [failover experiment](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=en#failover) on one host, the client recorded exactly one failed request in each of ten runs, with 320 requests in total.
 
-### Deutsch
+[GPU scheduling](https://github.com/matesc4/gpu-capacity-admission-control/blob/main/README.md) · [Benchmark quality](https://github.com/matesc4/benchmark-quality-telemetry/blob/main/README.md) · [Read-only MCP server](https://github.com/matesc4/read-only-mcp-server/blob/main/README.md) · [All work samples](https://github.com/matesc4/github-showcase/blob/main/README.md)
 
-Ich untersuche Störungen und helfe Teams zu entscheiden, ob sie eine Änderung fortsetzen, verschieben oder zurückrollen. Die Beispiele zeigen, wie ich die Wiederherstellung prüfe und Kunden über den Stand informiere.
+## Deutsch
 
-| Projekt | Leitfrage | Einblick |
-| --- | --- | --- |
-| [Linux und systemd](https://github.com/matesc4/linux-service-reliability-lab/blob/main/README.de.md) | Der Dienst läuft wieder. Beantwortet er auch eine neue Anfrage korrekt? | [Kundeninformation und Eskalation](https://github.com/matesc4/linux-service-reliability-lab/blob/main/SUPPORT-CASE.de.md) |
-| [Kubernetes und Kustomize](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.md) | Welche Endpunkte bleiben bei einem blockierten Rollout bereit? | [Rollback-Test im Code](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) |
-| [VM-Wartungsprüfung](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/README.de.md) | Reicht das Zeitfenster für Update und mögliche Wiederherstellung? | [Entscheidung und Übergabe](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/SUPPORT-CASE.de.md) |
+Im Plattformteam betreute ich mit einem Kollegen OpenShift- und OKD-Cluster für Entwicklung und Produktion. In meinen eigenen Labs prüfe ich, wann ein Dienst nach einem Ausfall wieder korrekt antwortet.
 
-[GitOps mit Argo CD](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=de#gitops) · Wie korrigiert Argo CD eine Abweichung auf K3s? [Prozess-Failover](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=de#failover) · Alle 320 Anfragen aus zehn Läufen auf einem Rechner im Detail.
+### Drei Fälle aus meinen Labs
 
-Das Linux-Lab bietet feste Testfälle und einen optionalen systemd-Lauf in einer Testumgebung. Die Kubernetes-Tests laufen in einem temporären kind-Cluster. Die Beispiele zu VM-Wartung, GPU und Benchmarks nutzen synthetische Daten.
+**[Linux / systemd](https://github.com/matesc4/linux-service-reliability-lab/blob/main/SUPPORT-CASE.de.md)**<br>
+Der Dienst war nach dem Neustart aktiv, lieferte aber einen alten Wert. Der Vorfall bleibt offen.<br>
+[Demo](https://matesc4.github.io/github-showcase/projects/linux-service-reliability-lab/index.html?lang=de) · [Code](https://github.com/matesc4/linux-service-reliability-lab/blob/main/lab.py) · [Tests](https://github.com/matesc4/linux-service-reliability-lab/blob/main/test_lab.py)
 
-[GPU-Warteschlange](https://github.com/matesc4/gpu-capacity-admission-control/blob/main/README.de.md) · [Benchmark-Auswertung](https://github.com/matesc4/benchmark-quality-telemetry/blob/main/README.de.md) · [MCP-Server mit Lesezugriff](https://github.com/matesc4/read-only-mcp-server/blob/main/README.de.md) · [Alle 21 Arbeitsproben mit Quellcode](https://github.com/matesc4/github-showcase/blob/main/README.de.md)
+**[Kubernetes-Rollback](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/README.md)**<br>
+Im `kind`-Cluster blieben beide bisherigen Endpunkte beim blockierten Rollout bereit. Der Rollback stellte den ursprünglichen Prüfpfad wieder her.<br>
+[Triage-Demo](https://matesc4.github.io/github-showcase/11-incident-triage/index.html?lang=de) · [Code](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/run.mjs) · [Tests](https://github.com/matesc4/github-showcase/blob/main/11-incident-triage/kind-lab/test.mjs)
 
-*Older forks are historical references. · Ältere Forks verweisen auf die jeweiligen Originalprojekte.*
+**[VM-Wartung](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/SUPPORT-CASE.de.md)**<br>
+Im simulierten Fall bleiben 35 Minuten. Update und Rollback brauchen zusammen 45 Minuten. Ich würde die Wartung verschieben.<br>
+[Demo](https://matesc4.github.io/github-showcase/projects/infrastructure-maintenance-preflight/index.html?lang=de) · [Code](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/preflight.py) · [Tests](https://github.com/matesc4/infrastructure-maintenance-preflight/blob/main/test_preflight.py)
+
+### GitOps und Failover
+
+[Argo CD](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=de#gitops) korrigierte die manuelle Änderung der ConfigMap ohne neuen Commit. Erst der nächste Commit stellte den ursprünglichen Sollwert wieder her.
+
+Im [Failover-Versuch](https://matesc4.github.io/github-showcase/11-incident-triage/labs/index.html?lang=de#failover) auf einem Rechner schlug bei jedem der zehn Durchläufe genau eine Anfrage fehl. Insgesamt zeichnete der Client 320 Anfragen auf.
+
+[GPU-Warteschlange](https://github.com/matesc4/gpu-capacity-admission-control/blob/main/README.de.md) · [Benchmark-Auswertung](https://github.com/matesc4/benchmark-quality-telemetry/blob/main/README.de.md) · [MCP-Server mit Lesezugriff](https://github.com/matesc4/read-only-mcp-server/blob/main/README.de.md) · [Alle Arbeitsproben](https://github.com/matesc4/github-showcase/blob/main/README.de.md)
